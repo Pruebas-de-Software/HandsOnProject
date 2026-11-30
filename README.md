@@ -42,11 +42,41 @@ Información de utilidad para el desarrollo del proyecto.
 
 **[Instrucciones ejecución proyecto / Semestre 2 2026](./semestres/2026-2/entregas.md)**
 
-Temas a ser desarrollados
+**Temas a ser desarrollados**
 
 - [RentSmart: Arriendo de espacios entre particulares](./semestres/2026-2/tema1.md)
 - [Mira: Gestión de proyectos Scrum y Kanban](./semestres/2026-2/tema2.md)
 - [CrowdStarter, plataforma web de crowdfunding](./semestres/2026-2/tema3.md)
+
+**🚀 Repositorios de proyectos 🚀**
+
+- **[Equipo 1: CrowdStarter, plataforma web de crowdfunding](https://github.com/inf331-grupo-1-crowdstarter/CrowdStarter)**
+  - Herramienta de testing: Pytest
+  - Tecnologías a usar en el proyecto: Django + Bootstrap + SQLite
+
+- **[Equipo 2: CrowdStarter, plataforma web de crowdfunding](https://github.com/IbenMG/Proyecto-PruebasdeSoftware)**
+  - Herramienta de testing: Playwright + Pytest
+  - Tecnologías a usar en el proyecto: React (Front-end) + Django REST Framework (Back-end) + PostgreSQL
+
+- **[Equipo 3: RentSmart, Arriendo de espacios entre particulares](https://github.com/AlejandroMG/inf331-equipo-3)**
+  - Herramienta de testing: Jest + Supertest + Playwright
+  - Tecnologías a usar en el proyecto: React (Front-end) + NestJS (Back-end) + PostgreSQL + Supabase Storage
+
+- **[Equipo 4: Mira, Gestión de proyectos Scrum y Kanban](https://github.com/nicolasmnz/proyecto-pruebas-software)**
+  - Herramienta de testing: Playwright + Jest + Vitest
+  - Tecnologías a usar en el proyecto: React (Front-end) + Node.js con Express (Back-end) + PostgreSQL
+
+- **[Equipo 5: CrowdStarter, plataforma web de crowdfunding](https://github.com/EstebanBecerraC/Proyecto_pds)**
+  - Herramienta de testing: Cypress + Bun Test
+  - Tecnologías a usar en el proyecto: Vue (Front-end) + Bun (Back-end) + SQLite
+
+- **[Equipo 6: Mira, Gestión de proyectos Scrum y Kanban](https://github.com/MiraPdS/mira)**
+  - Herramienta de testing: Vitest + React Testing Library
+  - Tecnologías a usar en el proyecto: React (Front-end) + Node.js con Express (Back-end) + PostgreSQL (Supabase) + Vercel/Render
+
+- **[Equipo 7: RentSmart, Arriendo de espacios entre particulares](https://github.com/JorgeJaceval/Pruebas-De-Software-RentSmart)**
+  - Herramienta de testing: Jest + Pytest
+  - Tecnologías a usar en el proyecto: React (Front-end) + FastAPI (Back-end) + PostgreSQL + Microsoft Azure
 
 ---
 
