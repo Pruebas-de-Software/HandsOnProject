@@ -19,6 +19,7 @@ Durante el curso se trabaja con tecnologías y herramientas reales como:
 - JIRA/Trello u otra  (gestión ágil)
 - Slack/Discord (coordinación de equipo/visualización de proceso CI/CD)
 - Jenkins/Azure DevOps/Github Actions (CI/CD)
+- Greentest.ai tenting integral aumentado con IA
 - Microsoft Azure/AWS/GCP/Vercel u otra (Plataforma Nube)
 - Herramientas de testing especializadas, para soporte de: 
   - Testing unitario
