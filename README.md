@@ -328,3 +328,4 @@ Pruebas de Software - UTFSM - 2026
 Este proyecto está bajo la [MIT License](./LICENSE)
 
 
+---
