@@ -59,12 +59,12 @@ Información de utilidad para el desarrollo del proyecto.
 - **[Equipo 2: CrowdStarter, plataforma web de crowdfunding](https://github.com/IbenMG/Proyecto-PruebasdeSoftware)**
   - Herramienta de testing: Pytest + Playwright + Selenium
   - Tecnologías usadas en el proyecto: React con Vite (Front-end) + Django REST Framework con JWT (Back-end) + PostgreSQL
-  - CI/CD: GitHub Actions + Jenkins con notificaciones a Slack, sin despliegue a producción
+  - CI/CD: GitHub Actions + Jenkins con notificaciones a Slack
 
 - **[Equipo 3: RentSmart, Arriendo de espacios entre particulares](https://github.com/AlejandroMG/inf331-equipo-3)**
   - Herramienta de testing: Jest + Supertest (Back-end) + Vitest (Front-end) + Playwright y Selenium para E2E
   - Tecnologías usadas en el proyecto: React con Vite (Front-end) + NestJS con Prisma (Back-end) + PostgreSQL + Docker Compose
-  - CI/CD: GitHub Actions con notificaciones a Discord; despliegue a Azure configurado pero sin VM creada
+  - CI/CD: GitHub Actions con notificaciones a Discord; despliegue a Azure 
 
 - **[Equipo 4: Mira, Gestión de proyectos Scrum y Kanban](https://github.com/nicolasmnz/proyecto-pruebas-software)**
   - Herramienta de testing: Jest + Supertest (API) + Vitest + React Testing Library (web) + Playwright para E2E
