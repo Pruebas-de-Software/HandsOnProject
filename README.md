@@ -65,6 +65,7 @@ Información de utilidad para el desarrollo del proyecto.
   - Herramienta de testing: Jest + Supertest (Back-end) + Vitest (Front-end) + Playwright y Selenium para E2E
   - Tecnologías usadas en el proyecto: React con Vite (Front-end) + NestJS con Prisma (Back-end) + PostgreSQL + Docker Compose
   - CI/CD: GitHub Actions con notificaciones a Discord; despliegue a Azure 
+  - Integraciones destacadas: Stripe (pagos y reembolsos) + Gemini API (descripciones con IA) + Leaflet (mapas)
 
 - **[Equipo 4: Mira, Gestión de proyectos Scrum y Kanban](https://github.com/nicolasmnz/proyecto-pruebas-software)**
   - Herramienta de testing: Jest + Supertest (API) + Vitest + React Testing Library (web) + Playwright para E2E
@@ -80,11 +81,13 @@ Información de utilidad para el desarrollo del proyecto.
   - Herramienta de testing: Vitest + React Testing Library + Supertest + MSW + Playwright para E2E
   - Tecnologías usadas en el proyecto: React con Vite (Front-end) + Node.js con Express y Prisma (Back-end) + PostgreSQL (Supabase)
   - CI/CD: GitHub Actions, desplegado en Vercel y Render
+  - Integraciones destacadas: dnd-kit (tablero Kanban con arrastrar y soltar) + TanStack Query
 
 - **[Equipo 7: RentSmart, Arriendo de espacios entre particulares](https://github.com/JorgeJaceval/Pruebas-De-Software-RentSmart)**
   - Herramienta de testing: Jest + React Testing Library (Front-end) + Pytest (Back-end) + Playwright para E2E
   - Tecnologías usadas en el proyecto: React con Vite (Front-end) + FastAPI con SQLModel (Back-end) + PostgreSQL + Docker Compose
   - CI/CD: GitHub Actions con notificaciones a Slack, desplegado en Microsoft Azure
+  - Integraciones destacadas: Gemini API (sugerencia de descripciones con IA) + pago simulado
 
 - **[Equipo 8: CrowdStarter, plataforma web de crowdfunding](https://github.com/j4vin/proyecto_pds)**
   - Herramienta de testing: Bun Test + Cypress para E2E
@@ -114,6 +117,7 @@ Información de utilidad para el desarrollo del proyecto.
   - Herramienta de testing: Jest + Supertest + Puppeteer para E2E
   - Tecnologías usadas en el proyecto: React con Vite y Tailwind CSS (Front-end) + Node.js con Express (Back-end) + MongoDB
   - CI/CD: GitHub Actions, desplegado en AWS (Amplify + ECS)
+  - Integraciones destacadas: Nodemailer + Brevo (correos) + node-cron (tareas programadas) + Recharts (gráficos) + pago simulado
 
 --- 
 ## 🧾 Versiones anteriores 
