@@ -52,36 +52,44 @@ Información de utilidad para el desarrollo del proyecto.
 **🚀 Repositorios de proyectos 🚀**
 
 - **[Equipo 1: CrowdStarter, plataforma web de crowdfunding](https://github.com/inf331-grupo-1-crowdstarter/CrowdStarter)**
-  - Herramienta de testing: Pytest
-  - Tecnologías a usar en el proyecto: Django + Bootstrap + SQLite
+  - Herramienta de testing: Pytest (pytest-django) + Playwright para E2E
+  - Tecnologías usadas en el proyecto: Django (monolito con templates) + Bootstrap + SQLite
+  - CI/CD: Jenkins con notificaciones a Slack
 
 - **[Equipo 2: CrowdStarter, plataforma web de crowdfunding](https://github.com/IbenMG/Proyecto-PruebasdeSoftware)**
-  - Herramienta de testing: Playwright + Pytest
-  - Tecnologías a usar en el proyecto: React (Front-end) + Django REST Framework (Back-end) + PostgreSQL
+  - Herramienta de testing: Pytest + Playwright + Selenium
+  - Tecnologías usadas en el proyecto: React con Vite (Front-end) + Django REST Framework con JWT (Back-end) + PostgreSQL
+  - CI/CD: GitHub Actions + Jenkins con notificaciones a Slack, sin despliegue a producción
 
 - **[Equipo 3: RentSmart, Arriendo de espacios entre particulares](https://github.com/AlejandroMG/inf331-equipo-3)**
-  - Herramienta de testing: Jest + Supertest + Playwright
-  - Tecnologías a usar en el proyecto: React (Front-end) + NestJS (Back-end) + PostgreSQL + Supabase Storage
+  - Herramienta de testing: Jest + Supertest (Back-end) + Vitest (Front-end) + Playwright y Selenium para E2E
+  - Tecnologías usadas en el proyecto: React con Vite (Front-end) + NestJS con Prisma (Back-end) + PostgreSQL + Docker Compose
+  - CI/CD: GitHub Actions con notificaciones a Discord; despliegue a Azure configurado pero sin VM creada
 
 - **[Equipo 4: Mira, Gestión de proyectos Scrum y Kanban](https://github.com/nicolasmnz/proyecto-pruebas-software)**
-  - Herramienta de testing: Playwright + Jest + Vitest
-  - Tecnologías a usar en el proyecto: React (Front-end) + Node.js con Express (Back-end) + PostgreSQL
+  - Herramienta de testing: Jest + Supertest (API) + Vitest + React Testing Library (web) + Playwright para E2E
+  - Tecnologías usadas en el proyecto: React con Vite (Front-end) + Node.js con Express (Back-end) + PostgreSQL + Docker + Nginx
+  - CI/CD: GitHub Actions + Jenkins con notificaciones a Slack, desplegado en AWS EC2
 
 - **[Equipo 5: CrowdStarter, plataforma web de crowdfunding](https://github.com/EstebanBecerraC/Proyecto_pds)**
-  - Herramienta de testing: Cypress + Bun Test
-  - Tecnologías a usar en el proyecto: Vue (Front-end) + Bun (Back-end) + SQLite
+  - Herramienta de testing: Bun Test + Cypress para E2E
+  - Tecnologías usadas en el proyecto: Vue 3 con Vite (Front-end) + Bun (Back-end) + SQLite
+  - CI/CD: Jenkins con notificaciones a Discord
 
 - **[Equipo 6: Mira, Gestión de proyectos Scrum y Kanban](https://github.com/MiraPdS/mira)**
-  - Herramienta de testing: Vitest + React Testing Library
-  - Tecnologías a usar en el proyecto: React (Front-end) + Node.js con Express (Back-end) + PostgreSQL (Supabase) + Vercel/Render
+  - Herramienta de testing: Vitest + React Testing Library + Supertest + MSW + Playwright para E2E
+  - Tecnologías usadas en el proyecto: React con Vite (Front-end) + Node.js con Express y Prisma (Back-end) + PostgreSQL (Supabase)
+  - CI/CD: GitHub Actions, desplegado en Vercel y Render
 
 - **[Equipo 7: RentSmart, Arriendo de espacios entre particulares](https://github.com/JorgeJaceval/Pruebas-De-Software-RentSmart)**
-  - Herramienta de testing: Jest + Pytest
-  - Tecnologías a usar en el proyecto: React (Front-end) + FastAPI (Back-end) + PostgreSQL + Microsoft Azure
+  - Herramienta de testing: Jest + React Testing Library (Front-end) + Pytest (Back-end) + Playwright para E2E
+  - Tecnologías usadas en el proyecto: React con Vite (Front-end) + FastAPI con SQLModel (Back-end) + PostgreSQL + Docker Compose
+  - CI/CD: GitHub Actions con notificaciones a Slack, desplegado en Microsoft Azure
 
 - **[Equipo 8: CrowdStarter, plataforma web de crowdfunding](https://github.com/j4vin/proyecto_pds)**
-  - Herramienta de testing: Cypress + Bun Test
-  - Tecnologías a usar en el proyecto: Vue (Front-end) + Bun (Back-end) + SQLite
+  - Herramienta de testing: Bun Test + Cypress para E2E
+  - Tecnologías usadas en el proyecto: Vue 3 con Vite (Front-end) + Bun (Back-end) + SQLite
+  - CI/CD: Jenkins con notificaciones a Discord y Slack
 
 ---
 
@@ -98,12 +106,14 @@ Información de utilidad para el desarrollo del proyecto.
 **🚀 Repositorios de proyectos 🚀**
 
 - **[Equipo 1: CampusLink, Red de oportunidades universitarias](https://github.com/CampusLink-INF301/CampusLink)**
-  - Herramienta de testing: Playwright
-  - Tecnologías a usar en el proyecto: React (Front-end) + NestJS (Back-end) + PostgreSQL + Railway/Vercel
+  - Herramienta de testing: Jest + Supertest + Playwright para E2E
+  - Tecnologías usadas en el proyecto: React con Vite (Front-end) + NestJS con TypeORM (Back-end) + PostgreSQL
+  - CI/CD: GitHub Actions con notificaciones a Discord, desplegado en Vercel y Railway
   
 - **[Equipo 2: VaquitApp, Juntas y fondos colectivos digitales](https://github.com/VaquitaApp/VaquitaApp)**
-  - Herramienta de testing: Puppeteer
-  - Tecnologías a usar en el proyecto: React + Node.js + Base de datos NoSQL(MongoDB) + Tailwind CSS + AWS
+  - Herramienta de testing: Jest + Supertest + Puppeteer para E2E
+  - Tecnologías usadas en el proyecto: React con Vite y Tailwind CSS (Front-end) + Node.js con Express (Back-end) + MongoDB
+  - CI/CD: GitHub Actions, desplegado en AWS (Amplify + ECS)
 
 --- 
 ## 🧾 Versiones anteriores 
