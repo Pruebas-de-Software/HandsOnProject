@@ -79,6 +79,10 @@ Información de utilidad para el desarrollo del proyecto.
   - Herramienta de testing: Jest + Pytest
   - Tecnologías a usar en el proyecto: React (Front-end) + FastAPI (Back-end) + PostgreSQL + Microsoft Azure
 
+- **[Equipo 8: CrowdStarter, plataforma web de crowdfunding](https://github.com/j4vin/proyecto_pds)**
+  - Herramienta de testing: Cypress + Bun Test
+  - Tecnologías a usar en el proyecto: Vue (Front-end) + Bun (Back-end) + SQLite
+
 ---
 
 ### 📅 Semestre 1
