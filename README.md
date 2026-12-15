@@ -77,7 +77,7 @@ Información de utilidad para el desarrollo del proyecto.
   - Tecnologías usadas en el proyecto: Vue 3 con Vite (Front-end) + Bun (Back-end) + SQLite
   - CI/CD: Jenkins con notificaciones a Discord
 
-- **[Equipo 6: Mira, Gestión de proyectos Scrum y Kanban](https://github.com/MiraPdS/mira) **
+- **[Equipo 6: Mira, Gestión de proyectos Scrum y Kanban](https://github.com/MiraPdS/mira)⭐**
   - Herramienta de testing: Vitest + React Testing Library + Supertest + MSW + Playwright para E2E
   - Tecnologías usadas en el proyecto: React con Vite (Front-end) + Node.js con Express y Prisma (Back-end) + PostgreSQL (Supabase)
   - CI/CD: GitHub Actions, desplegado en Vercel y Render
